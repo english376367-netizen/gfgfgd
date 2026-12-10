@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 6 · Lifestyles · SBT | Tiếng Anh 8</title>
+<style>
+:root{color-scheme:light;--ink:#1c3532;--muted:#516962;--brand:#126555;--dark:#0a3d35;--line:#d3e3db;--paper:#fff;--base:#eef5f0}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.55 system-ui,sans-serif}html{scroll-padding-top:84px} h1,h2,h3,p{margin:0}button,input,textarea,select{font:inherit}button,select{cursor:pointer}button,a,input,textarea,select{outline-offset:4px}button{border:1px solid var(--line);border-radius:8px;padding:.55rem .8rem;background:white;color:var(--ink);min-height:44px}button:hover:not(:disabled){border-color:var(--brand)}button:disabled{cursor:default;opacity:.72}a{color:var(--brand)}u{text-underline-offset:3px;text-decoration-thickness:2px}small{color:var(--muted)}
+.hero{background:var(--dark);color:white;padding:42px 20px 36px}.hero>div,main,.navinner{max-width:1050px;margin:auto}.hero p{color:#b5e5d2;font-weight:650}.hero h1{font-size:clamp(2.5rem,8vw,5.2rem);line-height:1.05;letter-spacing:-.05em;margin:8px 0}.hero .sub{color:#e5f4eb}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}.navinner{display:flex;gap:8px;align-items:center;overflow:auto;padding:8px 14px}.navinner a{white-space:nowrap;padding:8px;text-decoration:none;font-weight:650;border-radius:6px}.navinner a:hover{background:var(--base)}#score{margin-left:auto;white-space:nowrap;background:#e4f3e9;padding:5px 9px;border-radius:5px}
+main{padding:20px 14px 48px}.panel,article{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(14px,3vw,26px);margin:0 0 15px}.student,.summary-actions{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.student label{flex:1 1 185px;font-weight:650}.student input{display:block;width:100%;margin-top:4px}.jump{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.jump a{border:1px solid var(--line);padding:6px 9px;border-radius:6px;text-decoration:none;background:#f9fcfa}.jump a.done{background:#dbf3e8}
+input,select,textarea{padding:.6rem;border-radius:8px;border:1px solid #9bb6aa;background:white;color:var(--ink);min-height:44px;max-width:100%}textarea{display:block;width:100%;resize:vertical}.group{font-size:1.7rem;margin:28px 0 12px}.head{display:flex;gap:10px;align-items:baseline}.tag{background:#e3f1e8;color:var(--dark);font-size:.84rem;border-radius:5px;padding:3px 8px;white-space:nowrap;font-weight:750}.head h3{font-size:1.08rem}.block{background:#f2f7f3;border-radius:8px;padding:12px;margin:12px 0;white-space:pre-line}.block details p,.passage p{margin:.7rem 0}.work{margin-top:12px}.with-passage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}.passage{max-height:min(67vh,550px);overflow:auto;margin:0;white-space:pre-line}.question{padding:12px 0;border-bottom:1px solid var(--line)}.question:first-child{padding-top:0}.qtext{font-weight:620;margin-bottom:6px;white-space:pre-line}.options{display:flex;gap:6px;flex-wrap:wrap}.pron-row{display:inline-flex;margin-right:5px}.pron-row button+button{padding-inline:8px}.options button[aria-pressed=true]{background:#dbeee4;border-color:var(--brand)}.options button.correct{background:#d7f0df;border-color:#237c50}.options button.wrong{background:#fbe5df;border-color:#ac574b}.question img{display:block;width:min(100%,260px);height:150px;object-fit:contain;background:#f7faf8;border-radius:6px;margin:0 0 7px}.question input{width:min(100%,32rem)}.answer-row{margin:8px 0;display:flex;gap:6px;flex-wrap:wrap;min-height:48px;padding:5px;background:#f3f7f4;border:1px dashed #98b4a7;border-radius:7px}.answer-row:empty::before{content:'Chạm các từ theo thứ tự';color:var(--muted);padding:5px}.feedback{margin-top:7px;color:var(--dark);white-space:pre-line}.feedback.bad,.alert{color:#9d3c2d}.action{margin-top:13px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}.primary{background:var(--brand);color:white;border-color:var(--brand);font-weight:700}audio{display:block;max-width:100%;margin-top:9px}summary{cursor:pointer;font-weight:700}.tablewrap{overflow:auto;margin-top:8px}table{border-collapse:collapse;width:100%;min-width:510px}td,th{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}details+details{margin-top:13px}
+@media(max-width:680px){.with-passage{display:block}.passage{margin-bottom:12px;max-height:38vh}.head{align-items:flex-start}.hero{padding-top:30px}.navinner{padding-inline:8px}.student{gap:8px}}
+
+[hidden]{display:none!important}
+body{user-select:none;-webkit-user-select:none}
+input,textarea{user-select:text;-webkit-user-select:text}
+.gate{max-width:450px;margin:8vh auto;padding:24px}
+.gate form{display:grid;gap:10px;margin-top:12px}
+.gate label{font-weight:650}
+.gate input{width:100%}
+.exercise-menu h3{margin:14px 0 5px}
+.exercise-menu h3:first-child{margin-top:5px}
+.jump button.done{background:#dbf3e8}
+.pane{overflow:auto;scrollbar-gutter:stable;overscroll-behavior:contain;border:1px solid var(--line);border-radius:9px;padding:clamp(8px,2vw,14px);min-width:0;overflow-wrap:anywhere}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.dual .pane{height:clamp(330px,67vh,740px)}
+.dual .pane p,.transcript p{margin:0 0 .8rem}
+.translation{margin-top:14px}
+.translation p{margin:.35rem 0}
+.sentence{padding:8px 0;border-bottom:1px solid var(--line)}
+.vi{color:#285e51}
+.note{margin-top:7px;padding:9px;background:#eff6f0;border-radius:6px}
+.nav-question{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.nav-question select{max-width:100%}
+.tabs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.tabs button[aria-pressed=true]{background:var(--dark);color:white}
+audio{width:min(100%,440px)}
+.pron-row{max-width:100%}
+.qtext{overflow-wrap:anywhere}
+@media(max-width:540px){.dual{gap:6px}.dual .pane{height:66vh;padding:7px}.dual .pane button{padding:6px}.dual .options{display:grid}.dual .pane input{padding:.4rem}.dual .pane audio{min-width:0}.dual .pane .action button{font-size:.87rem}}
+</style><style>
+.question .qtext,.unit-intro{white-space:pre-line}
+.unit-image,.question img{display:block;max-width:100%;height:auto;margin:8px 0}
+.unit-image{max-height:480px;object-fit:contain;object-position:left top}
+.unit-multi{display:grid;gap:7px;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));margin-bottom:7px}
+.unit-checks{display:grid;gap:6px;margin:8px 0}
+.unit-checks label{display:flex;align-items:center;gap:8px}
+.unit-checks input{min-height:0}
+.sound-markers button{margin:2px;min-height:42px}
+.sound-markers .br{text-decoration:underline;text-underline-offset:.25em}
+.sound-markers .pr{text-decoration:underline double;text-underline-offset:.25em}
+.unit-intro{overflow:auto;overflow-wrap:anywhere}
+.unit-intro table{margin:8px 0;min-width:0;width:100%}
+</style></head>
+<body>
+<section class="panel gate" id="gate">
+<h1>Unit 6 · Lifestyles · SBT</h1>
+<form id="unlock">
+<label for="password">Mật khẩu vào làm bài</label>
+<input id="password" type="password" inputmode="numeric" autocomplete="off" required>
+<button class="primary">Vào làm bài</button>
+<p id="gate-error" class="alert" role="alert"></p>
+</form></section>
+<div id="workspace" hidden>
+<header class="hero"><div><p>GLOBAL SUCCESS · TIẾNG ANH 8</p><h1>Lifestyles · SBT</h1><div class="sub">Unit 6 · Lý thuyết và thực hành</div></div></header>
+<nav aria-label="Các phần của bài"><div class="navinner" id="nav"><strong id="score" aria-live="polite">0 điểm</strong></div></nav>
+<main>
+<section class="panel student" aria-label="Thông tin học sinh">
+<label>Họ và tên <input id="student" autocomplete="name"></label>
+<label>Lớp <input id="classroom"></label>
+<label>Email giáo viên <input id="teacher" type="email" placeholder="Không bắt buộc"></label>
+</section>
+<section class="panel" id="review">
+<details><summary>Từ vựng và cụm từ · <span id="count"></span> mục</summary>
+<div class="tablewrap"><table><thead><tr><th>Từ vựng</th><th>Loại từ</th><th>IPA</th><th>Nghĩa tiếng Việt</th><th>Nghe</th></tr></thead><tbody id="vocab"></tbody></table></div></details>
+<details><summary>Ngữ pháp · Tương lai đơn và câu điều kiện loại 1</summary>
+<div class="block">
+<p><b>Thì tương lai đơn</b> diễn tả dự đoán, khả năng, quyết định hoặc kết quả trong tương lai.</p>
+<p><b>Khẳng định</b> S + will + V. <b>Phủ định</b> S + will not (won’t) + V. <b>Câu hỏi</b> Will + S + V?</p>
+<p><i>We have to leave now, or we will miss the train.</i><br>Chúng ta phải đi ngay, nếu không sẽ lỡ tàu.</p>
+<p><i>If I fail the test, I will have to take the course again.</i><br>Nếu trượt bài kiểm tra, tôi sẽ phải học lại khóa này.</p>
+<p><b>Câu điều kiện loại 1</b> diễn tả điều kiện có thể xảy ra và kết quả dự kiến. If + S + V (hiện tại đơn), S + will/won’t + V. Khi mệnh đề if đứng đầu, dùng dấu phẩy.</p>
+<p><i>You will fail the test unless you study hard.</i><br>Bạn sẽ trượt bài kiểm tra trừ khi học chăm chỉ.</p>
+<p><i>You will fail the test if you don’t study hard.</i><br>Bạn sẽ trượt bài kiểm tra nếu không học chăm chỉ.</p>
+<p><b>Unless</b> thường tương đương <i>if … not</i>. Mệnh đề sau unless dùng hiện tại đơn khi nói về điều kiện tương lai.</p>
+<p><b>Diễn đạt sự chắc chắn</b> Sure. → Chắc chắn rồi. Yes, certainly. → Vâng, chắc chắn rồi.</p>
+</div></details>
+<details><summary>Phát âm · /br/ và /pr/</summary><div class="block">
+<p><b>/br/</b> bắt đầu bằng /b/ hữu thanh rồi chuyển ngay sang /r/. Ví dụ <u>br</u>idge, cele<u>br</u>ate.</p>
+<p><b>/pr/</b> bắt đầu bằng /p/ vô thanh rồi chuyển ngay sang /r/. Ví dụ <u>pr</u>actise, ex<u>pr</u>ess.</p>
+<p>Đọc liền hai phụ âm trong cùng một cụm. Các âm có thể xuất hiện ở đầu từ hoặc ở giữa từ. Dấu ˈ trong IPA đứng trước âm tiết được nhấn chính. Dấu ˌ đánh dấu trọng âm phụ.</p>
+</div></details>
+</section>
+<section class="panel exercise-menu" id="menu"><h2>Chọn exercise</h2><label for="exercise-kind">Dạng bài </label><select id="exercise-kind"><option value="">Tất cả</option></select><div id="jump"></div></section>
+<div id="lessons"></div>
+<section class="panel" id="results"><h2>Kết quả</h2><p id="totals" aria-live="polite"></p><div class="summary-actions action"><button id="email">Mở email gửi kết quả</button><button id="resetAll">Làm lại tất cả</button></div><p id="status" role="status"></p></section>
+</main></div>
+<script id="unit-data" type="application/json">{"sections": [{"id": "ex1", "label": "Ex 1", "group": "A · Pronunciation", "title": "Single-underline the words having the sound /br/ and double-underline the words having the sound /pr/ in the following sentences. Then read them aloud.", "items": [{"prompt": "He promised to mend the broken chair soon.", "answer": "broken / promised", "alternatives": [], "reason": "Broken /ˈbrəʊkən/ (bị hỏng) có /br/. Promised /ˈprɒmɪst/ (đã hứa) có /pr/.", "vi": "Anh ấy hứa sẽ sớm sửa chiếc ghế bị hỏng."}, {"prompt": "She printed these beautiful cards with images from Brazil.", "answer": "Brazil / printed", "alternatives": [], "reason": "Brazil /brəˈzɪl/ có /br/. Printed /ˈprɪntɪd/ (đã in) có /pr/.", "vi": "Cô ấy in những tấm thiệp đẹp này với hình ảnh từ Brazil."}, {"prompt": "Please do your best to prevent the children from breaking anything.", "answer": "breaking / prevent", "alternatives": [], "reason": "Breaking /ˈbreɪkɪŋ/ (làm vỡ) có /br/. Prevent /prɪˈvent/ (ngăn) có /pr/.", "vi": "Hãy cố hết sức để ngăn trẻ em làm vỡ bất cứ thứ gì."}, {"prompt": "The brakes on my bike are not working properly.", "answer": "brakes / properly", "alternatives": [], "reason": "Brakes /breɪks/ (phanh) có /br/. Properly /ˈprɒpəli/ (đúng cách) có /pr/.", "vi": "Phanh xe đạp của tôi hoạt động không bình thường."}, {"prompt": "Brian is practising the piano.", "answer": "Brian / practising", "alternatives": [], "reason": "Brian /ˈbraɪən/ là tên riêng có /br/. Practising /ˈpræktɪsɪŋ/ (đang luyện tập) có /pr/.", "vi": "Brian đang tập đàn piano."}], "kind": "Phát âm và trọng âm", "classify": "sounds"}, {"id": "ex2", "label": "Ex 2", "group": "A · Pronunciation", "title": "Choose the word A, B, C, or D that has a different stress pattern in each line.", "items": [{"prompt": "Choose the word with a different stress pattern.", "choices": [["A", "lifestyle"], ["B", "native"], ["C", "diet"], ["D", "unique"]], "answer": "D", "reason": "Unique /juˈniːk/ nhấn âm 2. Lifestyle /ˈlaɪfstaɪl/, native /ˈneɪtɪv/ và diet /ˈdaɪət/ nhấn âm 1.", "vi": "lifestyle: lối sống, native: bản địa, diet: chế độ ăn, unique: độc đáo."}, {"prompt": "Choose the word with a different stress pattern.", "choices": [["A", "promise"], ["B", "pronounce"], ["C", "maintain"], ["D", "behave"]], "answer": "A", "reason": "Promise /ˈprɒmɪs/ nhấn âm 1. Pronounce /prəˈnaʊns/, maintain /meɪnˈteɪn/ và behave /bɪˈheɪv/ nhấn âm 2.", "vi": "promise: hứa, pronounce: phát âm, maintain: duy trì, behave: cư xử."}, {"prompt": "Choose the word with a different stress pattern.", "choices": [["A", "festival"], ["B", "suitable"], ["C", "behaviour"], ["D", "practical"]], "answer": "C", "reason": "Behaviour /bɪˈheɪvjə(r)/ nhấn âm 2. Festival /ˈfestɪvl/, suitable /ˈsuːtəbl/ và practical /ˈpræktɪkl/ nhấn âm 1.", "vi": "festival: lễ hội, suitable: phù hợp, behaviour: hành vi, practical: thiết thực."}, {"prompt": "Choose the word with a different stress pattern.", "choices": [["A", "original"], ["B", "relationship"], ["C", "interaction"], ["D", "conditional"]], "answer": "C", "reason": "Interaction /ˌɪntərˈækʃn/ có trọng âm chính ở âm 3. Original /əˈrɪdʒənl/, relationship /rɪˈleɪʃnʃɪp/ và conditional /kənˈdɪʃənl/ nhấn âm 2.", "vi": "original: ban đầu, relationship: mối quan hệ, interaction: sự tương tác, conditional: có điều kiện."}, {"prompt": "Choose the word with a different stress pattern.", "choices": [["A", "leisurely"], ["B", "respectful"], ["C", "cultural"], ["D", "certainly"]], "answer": "B", "reason": "Respectful /rɪˈspektfl/ nhấn âm 2. Leisurely /ˈleʒəli/, cultural /ˈkʌltʃərəl/ và certainly /ˈsɜːtnli/ nhấn âm 1.", "vi": "leisurely: thong thả, respectful: đầy tôn trọng, cultural: thuộc văn hóa, certainly: chắc chắn."}], "kind": "Phát âm và trọng âm", "pronounce": true}, {"id": "ex3", "label": "Ex 1", "group": "B · Vocabulary & Grammar", "title": "Mark the letter A, B, C, or D to indicate the word that does NOT belong in each line.", "items": [{"prompt": "Which word does not belong?", "choices": [["A", "unless"], ["B", "if"], ["C", "though"], ["D", "harmless"]], "answer": "D", "reason": "Harmless là tính từ; ba từ còn lại là liên từ.", "vi": "unless: trừ khi, if: nếu, though: mặc dù, harmless: vô hại."}, {"prompt": "Which word does not belong?", "choices": [["A", "concentrate"], ["B", "serve"], ["C", "interaction"], ["D", "maintain"]], "answer": "C", "reason": "Interaction là danh từ; các từ còn lại là động từ.", "vi": "concentrate: tập trung, serve: phục vụ, interaction: sự tương tác, maintain: duy trì."}, {"prompt": "Which word does not belong?", "choices": [["A", "lifestyle"], ["B", "lively"], ["C", "difference"], ["D", "behaviour"]], "answer": "B", "reason": "Lively là tính từ; các từ còn lại là danh từ.", "vi": "lifestyle: lối sống, lively: sôi nổi, difference: sự khác biệt, behaviour: hành vi."}, {"prompt": "Which word does not belong?", "choices": [["A", "greeting"], ["B", "online"], ["C", "healthy"], ["D", "cultural"]], "answer": "A", "reason": "Greeting là danh từ; ba từ còn lại có thể dùng làm tính từ.", "vi": "greeting: lời chào, online: trực tuyến, healthy: lành mạnh, cultural: thuộc văn hóa."}, {"prompt": "Which word does not belong?", "choices": [["A", "hurry"], ["B", "nomadic"], ["C", "sociable"], ["D", "tribal"]], "answer": "A", "reason": "Hurry có thể là động từ hoặc danh từ. Nomadic, sociable và tribal là tính từ.", "vi": "hurry: vội, nomadic: du mục, sociable: hòa đồng, tribal: thuộc bộ tộc."}], "kind": "Trắc nghiệm"}, {"id": "ex4", "label": "Ex 2", "group": "B · Vocabulary & Grammar", "title": "Complete each of the sentences with a word or phrase from the box.", "items": [{"prompt": "Knowing some local ___ will make it easier to travel in some countries.", "answer": "cultural differences", "alternatives": [], "reason": "Sau some local cần danh từ số nhiều chỉ những khác biệt về văn hóa.", "vi": "Biết một số khác biệt về văn hóa địa phương sẽ giúp bạn đi du lịch dễ dàng hơn ở một số nước."}, {"prompt": "When abroad, watch and see what other people are doing, and try to match their ___ if you can.", "answer": "behaviour", "alternatives": ["behavior"], "reason": "Their cần theo sau bằng danh từ. Match their behaviour là làm theo cách họ cư xử.", "vi": "Khi ở nước ngoài, hãy quan sát người khác và cố làm theo cách họ cư xử nếu có thể."}, {"prompt": "Americans won’t understand you unless you ___ your pronunciation more.", "answer": "practise", "alternatives": ["practice"], "reason": "Sau you trong mệnh đề unless dùng động từ nguyên mẫu. Practise your pronunciation là luyện phát âm.", "vi": "Người Mỹ sẽ không hiểu bạn trừ khi bạn luyện phát âm nhiều hơn."}, {"prompt": "Maintaining a ___ and learning good habits have a lot of benefits.", "answer": "healthy lifestyle", "alternatives": [], "reason": "Maintain a healthy lifestyle là duy trì lối sống lành mạnh.", "vi": "Duy trì lối sống lành mạnh và học các thói quen tốt đem lại nhiều lợi ích."}, {"prompt": "Doctors say that good ___ can help you reduce your risk of a heart attack and other illnesses.", "answer": "lifestyle habits", "alternatives": [], "reason": "Cụm lifestyle habits chỉ các thói quen trong sinh hoạt ảnh hưởng đến sức khỏe.", "vi": "Các bác sĩ nói thói quen sinh hoạt tốt giúp giảm nguy cơ đau tim và các bệnh khác."}, {"prompt": "Online lessons connect students and teachers through a live video platform, where they have ___ lessons.", "answer": "interactive", "alternatives": [], "reason": "Trước lessons cần tính từ. Interactive nói đến việc học sinh và giáo viên có thể tương tác.", "vi": "Bài học trực tuyến kết nối học sinh với giáo viên qua nền tảng video trực tiếp, nơi họ có các tiết học tương tác."}], "kind": "Điền từ và viết câu", "bank": "healthy lifestyle · cultural differences · behaviour · interactive · lifestyle habits · practise"}, {"id": "ex5", "label": "Ex 3", "group": "B · Vocabulary & Grammar", "title": "Complete each of the following sentences, using a word or phrase.", "items": [{"prompt": "Modern technology enables more and more people to ___ from home.", "answer": "work", "alternatives": ["study"], "reason": "Enable someone to + động từ nguyên mẫu. Work và study đều phù hợp với from home.", "vi": "Công nghệ hiện đại giúp ngày càng nhiều người làm việc hoặc học tập tại nhà."}, {"prompt": "When he saw me from a distance, he waved his hand to ___ me.", "answer": "greet", "alternatives": ["say hello to"], "reason": "To + động từ chỉ mục đích. Vẫy tay là để chào.", "vi": "Khi thấy tôi từ xa, anh ấy vẫy tay để chào tôi."}, {"prompt": "We are ___, so you won’t have time to make some tea before we go.", "answer": "in a hurry", "alternatives": ["late", "in a rush"], "reason": "Be in a hurry là đang vội. Be late là đã muộn. Cả hai giải thích vì sao không còn thời gian.", "vi": "Chúng ta đang vội, nên bạn sẽ không có thời gian pha trà trước khi đi."}, {"prompt": "If we don’t save electricity, there ___ be power cuts.", "answer": "will", "alternatives": [], "reason": "Kết quả có thể xảy ra trong tương lai dùng will + be.", "vi": "Nếu chúng ta không tiết kiệm điện, sẽ có những đợt cắt điện."}, {"prompt": "She won’t go to school ___ she feels better tomorrow.", "answer": "unless", "alternatives": [], "reason": "Unless nghĩa là trừ khi, nêu điều kiện duy nhất để cô ấy đi học.", "vi": "Cô ấy sẽ không đi học trừ khi ngày mai cảm thấy khỏe hơn."}, {"prompt": "La Tomatina is a festival in Spain that is all about ___.", "answer": "throwing tomatoes", "alternatives": [], "reason": "Sau about dùng danh từ hoặc V-ing. Lễ hội này có hoạt động ném cà chua.", "vi": "La Tomatina là lễ hội ở Tây Ban Nha xoay quanh việc ném cà chua."}], "kind": "Điền từ và viết câu"}, {"id": "ex6", "label": "Ex 4", "group": "B · Vocabulary & Grammar", "title": "Use the correct forms of the verbs in brackets to complete the passage.", "items": [{"prompt": "The bus (1. arrive) ___ at 8:30 a.m.", "answer": "will arrive", "alternatives": ["arrives"], "reason": "Will arrive nêu sự việc tương lai. Arrives cũng đúng khi nói về lịch trình cố định.", "vi": "Xe buýt sẽ đến lúc 8 giờ 30 sáng.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "They are expected (2. reach) ___ Heritage Village at around 10:00 a.m.", "answer": "to reach", "alternatives": [], "reason": "Be expected + to V nghĩa là dự kiến sẽ làm gì.", "vi": "Các em dự kiến đến Làng Di sản khoảng 10 giờ sáng.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "On arrival, students (3. go) ___ around to see the various exhibits.", "answer": "will go", "alternatives": [], "reason": "Hoạt động sẽ diễn ra sau khi đến nơi, dùng will + go.", "vi": "Khi đến nơi, học sinh sẽ đi xem các hiện vật trưng bày.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "Then they (4. play) ___ in the park unless it (5) ___ heavily.", "answer": "will play", "alternatives": [], "reason": "Đây là kết quả trong mệnh đề chính, dùng will + play.", "vi": "Sau đó các em sẽ chơi trong công viên, trừ khi trời mưa to.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "Then they (4) ___ in the park unless it (5. rain) ___ heavily.", "answer": "rains", "alternatives": [], "reason": "Mệnh đề unless dùng hiện tại đơn. It đi với rains.", "vi": "Sau đó các em sẽ chơi trong công viên, trừ khi trời mưa to.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "Around 12:00 p.m., all students (6. assemble) ___ for lunch.", "answer": "will assemble", "alternatives": [], "reason": "Dùng will + assemble để nêu thời điểm tập trung trong tương lai.", "vi": "Khoảng 12 giờ trưa, tất cả học sinh sẽ tập trung ăn trưa.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "After having a short rest, they (7. sit) ___ in a circle, singing songs and playing games.", "answer": "will sit", "alternatives": [], "reason": "Dùng will + sit để kể việc tiếp theo trong lịch dã ngoại.", "vi": "Sau khi nghỉ một lát, các em sẽ ngồi thành vòng tròn, hát và chơi trò chơi.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "At around 4:00 p.m., students (8. get on) ___ the bus and go home.", "answer": "will get on", "alternatives": [], "reason": "Will đứng trước get on và cũng chi phối động từ go ở vế sau.", "vi": "Khoảng 4 giờ chiều, học sinh sẽ lên xe buýt về nhà.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}, {"prompt": "We all hope they (9. have) ___ a fun day.", "answer": "will have", "alternatives": [], "reason": "Hope + mệnh đề tương lai diễn tả điều mong đợi sẽ xảy ra.", "vi": "Tất cả chúng tôi đều hy vọng các em sẽ có một ngày vui vẻ.", "hint": "Xác định động từ nằm trong mệnh đề chỉ tương lai, chỉ điều kiện, hay sau cấu trúc be expected."}], "kind": "Điền từ và viết câu", "intro": "The students in grade 5 will have their school picnic tomorrow. They need to be at the school playground by 8:00 a.m. to go to Heritage Village.\n\nThe bus (1. arrive) ___ at 8:30 a.m. They are expected (2. reach) ___ Heritage Village at around 10:00 a.m. On arrival, students (3. go) ___ around to see the various exhibits. Then they (4. play) ___ in the park unless it (5. rain) ___ heavily. Around 12:00 p.m., all students (6. assemble) ___ for lunch. After having a short rest, they (7. sit) ___ in a circle, singing songs and playing games. At around 4:00 p.m., students (8. get on) ___ the bus and go home. We all hope they (9. have) ___ a fun day."}, {"id": "ex7", "label": "Ex 5", "group": "B · Vocabulary & Grammar", "title": "Match each beginning 1–5 with a suitable ending A–E. Then choose IF or UNLESS to write the sentences.", "items": [{"prompt": "He won’t go to the fancy-dress party …", "answer": "He won’t go to the fancy-dress party unless his mother allows him to go.", "alternatives": [], "reason": "Nối với C. Unless nêu điều kiện cần là mẹ cho phép.", "vi": "Anh ấy sẽ không đi dự tiệc hóa trang trừ khi mẹ cho phép.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "Will you take part in the race …", "answer": "Will you take part in the race if your bike is repaired?", "alternatives": [], "reason": "Nối với E. If nêu điều kiện xe đạp được sửa.", "vi": "Bạn sẽ tham gia cuộc đua nếu xe đạp được sửa chứ?", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "I won’t be able to visit you tomorrow …", "answer": "I won’t be able to visit you tomorrow unless my sister lends me her bicycle.", "alternatives": [], "reason": "Nối với A. Unless mang nghĩa trừ khi chị cho mượn xe.", "vi": "Ngày mai tôi sẽ không thể đến thăm bạn trừ khi chị tôi cho tôi mượn xe đạp.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "The project won’t be finished by next week …", "answer": "The project won’t be finished by next week unless we spend all evening working on it.", "alternatives": [], "reason": "Nối với B. Unless đưa ra điều kiện cần để dự án kịp hoàn thành.", "vi": "Dự án sẽ không hoàn thành vào tuần tới trừ khi chúng tôi dành cả buổi tối để làm.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "The students won’t perform the play …", "answer": "The students won’t perform the play if they don’t like it.", "alternatives": [], "reason": "Nối với D. Vế sau đã có don’t, nên dùng if để nêu điều kiện phủ định.", "vi": "Học sinh sẽ không diễn vở kịch nếu các em không thích nó.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}], "kind": "Điền từ và viết câu", "intro": "A. my sister lends me her bicycle\nB. we spend all evening working on it\nC. his mother allows him to go\nD. they don’t like it\nE. your bike is repaired?"}, {"id": "ex8", "label": "Ex 6", "group": "B · Vocabulary & Grammar", "title": "Choose the correct answer A, B, C, or D to complete each sentence.", "items": [{"prompt": "Technology has improved our lifestyles and has provided us with opportunities to enjoy more ___ time.", "choices": [["A", "freedom"], ["B", "leisure"], ["C", "vacation"], ["D", "hobby"]], "answer": "B", "reason": "Leisure time là cụm từ chỉ thời gian rảnh.", "vi": "Công nghệ cải thiện lối sống và tạo cơ hội cho chúng ta tận hưởng nhiều thời gian rảnh hơn."}, {"prompt": "There are different types of street food among regions and ___ around the world.", "choices": [["A", "cultures"], ["B", "traditions"], ["C", "customs"], ["D", "habits"]], "answer": "A", "reason": "Regions and cultures nói đến các vùng và nền văn hóa khác nhau.", "vi": "Có nhiều loại thức ăn đường phố khác nhau giữa các vùng và nền văn hóa trên thế giới."}, {"prompt": "The increase in obesity is a result of poor diet and a(n) ___ lifestyle.", "choices": [["A", "health"], ["B", "healthy"], ["C", "unhealthy"], ["D", "active"]], "answer": "C", "reason": "Unhealthy là tính từ mang nghĩa không lành mạnh, phù hợp với hậu quả béo phì.", "vi": "Béo phì gia tăng do chế độ ăn kém và lối sống không lành mạnh."}, {"prompt": "How did people in the past ___ their food when there were no refrigerators?", "choices": [["A", "have"], ["B", "make"], ["C", "keep"], ["D", "cook"]], "answer": "C", "reason": "Keep food ở đây nghĩa là giữ, bảo quản thực phẩm.", "vi": "Ngày xưa người ta bảo quản thức ăn thế nào khi chưa có tủ lạnh?"}, {"prompt": "___ a healthier lifestyle means lowering your risk of developing many illnesses.", "choices": [["A", "Living"], ["B", "Making"], ["C", "Getting"], ["D", "Letting"]], "answer": "A", "reason": "Live a lifestyle là sống theo một lối sống. Cụm V-ing làm chủ ngữ.", "vi": "Sống lành mạnh hơn giúp giảm nguy cơ mắc nhiều bệnh."}, {"prompt": "It is considered ___ to turn up for dinner on time in Tanzania: you should be 15 minutes late.", "choices": [["A", "polite"], ["B", "modern"], ["C", "suitable"], ["D", "rude"]], "answer": "D", "reason": "Vế sau nói nên đến muộn 15 phút, nên từ phù hợp theo câu là rude, nghĩa là bất lịch sự.", "vi": "Theo câu này, đến ăn tối đúng giờ ở Tanzania bị xem là bất lịch sự. Bạn nên đến muộn 15 phút."}, {"prompt": "If you stay awake all night, you ___ very tired tomorrow.", "choices": [["A", "are"], ["B", "were"], ["C", "will be"], ["D", "would be"]], "answer": "C", "reason": "Điều kiện loại 1 dùng hiện tại đơn sau if và will + V cho kết quả tương lai.", "vi": "Nếu thức trắng đêm, ngày mai bạn sẽ rất mệt."}, {"prompt": "With ___ technology, we will be able to have smaller and smaller computers.", "choices": [["A", "traditional"], ["B", "native"], ["C", "social"], ["D", "modern"]], "answer": "D", "reason": "Modern technology nghĩa là công nghệ hiện đại, phù hợp với tiến bộ thu nhỏ máy tính.", "vi": "Với công nghệ hiện đại, chúng ta sẽ có những máy tính ngày càng nhỏ."}, {"prompt": "___ something unexpected happens, we will have our exams in late May.", "choices": [["A", "Therefore"], ["B", "Although"], ["C", "Because"], ["D", "Unless"]], "answer": "D", "reason": "Unless nghĩa là trừ khi, đưa ra ngoại lệ đối với lịch thi dự kiến.", "vi": "Trừ khi có việc bất ngờ xảy ra, chúng ta sẽ thi vào cuối tháng Năm."}, {"prompt": "“Can we try the street food in Ho Chi Minh City?” – “___”", "choices": [["A", "Thank you."], ["B", "Certainly."], ["C", "Why so?"], ["D", "Can we?"]], "answer": "B", "reason": "Certainly là lời khẳng định phù hợp khi ai đó hỏi có thể làm gì không.", "vi": "“Chúng ta có thể thử thức ăn đường phố ở Thành phố Hồ Chí Minh không?” – “Chắc chắn rồi.”"}], "kind": "Trắc nghiệm"}, {"id": "ex9", "label": "Ex 1", "group": "C · Speaking", "title": "Choose the most suitable response A, B, C, or D to complete each of the following exchanges. Then practise with a friend.", "items": [{"prompt": "A: The service in the new school library is very good. – B: ___.", "choices": [["A", "Certainly."], ["B", "How good!"], ["C", "What for?"], ["D", "Completely."]], "answer": "A", "reason": "Certainly thể hiện sự đồng tình chắc chắn với nhận xét.", "vi": "A: Dịch vụ ở thư viện mới của trường rất tốt. – B: Đúng vậy, chắc chắn rồi."}, {"prompt": "A: Cultural differences include what we eat and how we eat. – B: ___.", "choices": [["A", "Sure."], ["B", "Confidently."], ["C", "Terrible."], ["D", "Amazingly."]], "answer": "A", "reason": "Sure là lời đồng tình tự nhiên trong hội thoại.", "vi": "A: Khác biệt văn hóa bao gồm việc chúng ta ăn gì và ăn như thế nào. – B: Đúng vậy."}, {"prompt": "A: Our teacher walks six kilometres to school every day as a way of exercising. – B: ___.", "choices": [["A", "Unacceptable!"], ["B", "Unbelievable!"], ["C", "Nothing!"], ["D", "Of course."]], "answer": "B", "reason": "Unbelievable! thể hiện sự ngạc nhiên trước quãng đường giáo viên đi bộ mỗi ngày.", "vi": "A: Giáo viên của chúng tôi đi bộ sáu ki-lô-mét đến trường mỗi ngày để tập thể dục. – B: Thật khó tin!"}, {"prompt": "A: Can I go into an Ede longhouse? – B: ___.", "choices": [["A", "Really."], ["B", "Me, too."], ["C", "I can’t."], ["D", "Certainly."]], "answer": "D", "reason": "Certainly là cách đồng ý khi người khác xin phép.", "vi": "A: Tôi có thể vào nhà dài của người Êđê không? – B: Chắc chắn được."}, {"prompt": "A: Are traffic jams a problem in your town? – B: ___.", "choices": [["A", "No problem."], ["B", "How awful!"], ["C", "Not at all."], ["D", "Is it?"]], "answer": "C", "reason": "Not at all nghĩa là hoàn toàn không, trả lời trực tiếp câu hỏi có hay không.", "vi": "A: Ùn tắc giao thông có phải là vấn đề ở thị trấn bạn không? – B: Hoàn toàn không."}], "kind": "Trắc nghiệm"}, {"id": "ex10", "label": "Ex 2", "group": "C · Speaking", "title": "Work in pairs. Take turns to ask and answer, using the following information.", "items": [{"prompt": "How / life / that mountainous village? – Very peaceful.", "answer": null, "sample": "A: How is life in that mountainous village? B: It’s very peaceful."}, {"prompt": "Prefer / life / big city? – No. I / like / country life / better.", "answer": null, "sample": "A: Do you prefer life in a big city to country life? B: No. I like country life better."}, {"prompt": "What / you / do / if / no Internet connection / tomorrow? – Read books / play outdoors.", "answer": null, "sample": "A: What will you do if there’s no Internet connection tomorrow? B: I’ll read books or play outdoors."}, {"prompt": "What / you / do / have / healthy lifestyle? – I / exercise / sports / diet / sleep.", "answer": null, "sample": "A: What do you usually do to have a healthy lifestyle? B: I exercise, play sports, have a balanced diet and get enough sleep."}], "kind": "Nói", "open": true}, {"id": "ex11", "label": "Ex 3", "group": "C · Speaking", "title": "Work in groups. Talk about the following topic: Modern lifestyle in our country is different from that in the past. You can refer to the following.", "items": [{"prompt": "Food and cooking · ways of learning · clothing · festivals · way of learning", "answer": null, "sample": "In the past, families often cooked at home and students used mainly printed books. Today, many families order meals online, and students can watch lessons or practise English on their phones. People also have more choices in the clothes they wear. Traditional festivals are still important, and families can share photos with relatives who live far away."}], "kind": "Nói", "open": true}, {"id": "ex12", "label": "Ex 1", "group": "D · Reading", "title": "Choose the correct answer A, B, C, or D to fill in each numbered blank to complete the passage.", "items": [{"prompt": "Blank (1)", "choices": [["A", "plans"], ["B", "tips"], ["C", "arguments"], ["D", "choices"]], "answer": "B", "reason": "Tips on how to … là những lời khuyên về cách làm gì.", "vi": "Sau đây là một số lời khuyên về cách hòa nhập.", "evidence": ["Đoạn 1", "Here are some (1) tips on how to fit in.", "Sau đây là một số lời khuyên về cách hòa nhập."]}, {"prompt": "Blank (2)", "choices": [["A", "unsafe"], ["B", "excited"], ["C", "satisfied"], ["D", "awkward"]], "answer": "D", "reason": "Awkward là lúng túng hoặc ngượng ngùng, phù hợp với tình huống khác biệt văn hóa.", "vi": "Du khách đến một đất nước xa lạ đôi lúc sẽ cảm thấy lúng túng.", "evidence": ["Đoạn 2", "Every traveller to a foreign country feels (2) awkward at some point.", "Du khách đến một đất nước xa lạ đôi lúc sẽ cảm thấy lúng túng."]}, {"prompt": "Blank (3)", "choices": [["A", "but"], ["B", "because"], ["C", "so"], ["D", "or"]], "answer": "B", "reason": "Vế sau giải thích lý do phải mặc phù hợp, nên dùng because.", "vi": "Mặc trang phục phù hợp cũng rất quan trọng vì người địa phương sẽ đánh giá bạn qua trang phục.", "evidence": ["Đoạn 3", "Wearing proper clothes is important too (3) because locals will judge you by what you wear.", "Mặc trang phục phù hợp cũng rất quan trọng vì người địa phương sẽ đánh giá bạn qua trang phục."]}, {"prompt": "Blank (4)", "choices": [["A", "leave"], ["B", "make"], ["C", "bring"], ["D", "take"]], "answer": "A", "reason": "Leave something at home nghĩa là để vật gì ở nhà.", "vi": "Vì vậy, hãy để chiếc quần bò rách ở nhà.", "evidence": ["Đoạn 3", "So (4) leave your torn jeans at home.", "Vì vậy, hãy để chiếc quần bò rách ở nhà."]}, {"prompt": "Blank (5)", "choices": [["A", "natural"], ["B", "advisable"], ["C", "cautions"], ["D", "unnecessary"]], "answer": "C", "reason": "Đáp án tài liệu là C, nhưng từ được in là cautions. Sau be cần tính từ cautious trong cụm be cautious about.", "vi": "Bạn cũng nên thận trọng khi bộc lộ cảm xúc.", "evidence": ["Đoạn 4", "Also be (5) cautions [nguyên văn đáp án] about expressing emotions.", "Bạn cũng nên thận trọng khi bộc lộ cảm xúc."]}], "kind": "Đọc hiểu", "passage": true, "bilingual": [[["Cultural differences occur wherever you go abroad.", "Bạn sẽ gặp những khác biệt về văn hóa ở bất cứ nơi nào mình đến ở nước ngoài."], ["When visiting another country, you should be aware of those differences and respect them.", "Khi đến thăm một quốc gia khác, bạn nên nhận biết và tôn trọng những khác biệt đó."], ["Here are some (1) ___ on how to fit in.", "Sau đây là một số lời khuyên về cách hòa nhập."]], [["Every traveller to a foreign country feels (2) ___ at some point.", "Du khách đến một đất nước xa lạ đôi lúc sẽ cảm thấy lúng túng."], ["How you act may make locals laugh.", "Cách bạn hành xử có thể khiến người dân địa phương bật cười."], ["Your best defense is a sense of humor.", "Khiếu hài hước là cách ứng phó tốt nhất."], ["If you can laugh off eating with the wrong hand in India, locals will be more accepting of you.", "Nếu bạn có thể cười xòa khi lỡ dùng sai tay để ăn ở Ấn Độ, người dân địa phương sẽ dễ thông cảm hơn."]], [["Wearing proper clothes is important too (3) ___ locals will judge you by what you wear.", "Mặc trang phục phù hợp cũng rất quan trọng vì người địa phương sẽ đánh giá bạn qua trang phục."], ["In some Middle Eastern countries, exposing your flesh is forbidden, especially if you are a woman.", "Ở một số nước Trung Đông, việc để lộ da thịt bị cấm, đặc biệt nếu bạn là phụ nữ."], ["So (4) ___ your torn jeans at home.", "Vì vậy, hãy để chiếc quần bò rách ở nhà."]], [["Also be (5) ___ about expressing emotions.", "Bạn cũng nên thận trọng khi bộc lộ cảm xúc."], ["Getting angry in Southeast Asia just makes you look silly.", "Nổi nóng ở Đông Nam Á chỉ khiến bạn trông ngớ ngẩn."], ["In some countries it is unwise to kiss in public.", "Ở một số nước, hôn ở nơi công cộng là điều thiếu khôn ngoan."]]], "passageHTML": ["Cultural differences occur wherever you go abroad. When visiting another country, you should be aware of those differences and respect them. Here are some (1) ___ on how to fit in.", "Every traveller to a foreign country feels (2) ___ at some point. How you act may make locals laugh. Your best defense is a sense of humor. If you can laugh off eating with the wrong hand in India, locals will be more accepting of you.", "Wearing proper clothes is important too (3) ___ locals will judge you by what you wear. In some Middle Eastern countries, exposing your flesh is forbidden, especially if you are a woman. So (4) ___ your torn jeans at home.", "Also be (5) ___ about expressing emotions. Getting angry in Southeast Asia just makes you look silly. In some countries it is unwise to kiss in public."]}, {"id": "ex13", "label": "Ex 2", "group": "D · Reading", "title": "Read the two passages and answer the questions on page 49.", "items": [{"prompt": "How long did Lan Tran study in Sweden?", "answer": "For a year", "alternatives": ["a year", "one year", "for one year", "for 1 year", "1 year", "She studied in Sweden for a year", "She went to school there for a year"], "reason": "Cụm for a year cho biết thời gian Lan học tại đó.", "vi": "Lan Trần học ở Thụy Điển trong một năm.", "evidence": ["Lan Tran", "I went to school there for a year.", "Tôi đi học ở đó một năm."]}, {"prompt": "Did she like to study in Sweden?", "answer": "No, she didn’t", "alternatives": ["No", "No, she did not", "She didn’t like it"], "reason": "Câu I didn’t like it cho thấy câu trả lời là không.", "vi": "Không, cô ấy không thích học ở Thụy Điển.", "evidence": ["Lan Tran", "Well, I didn’t like it.", "Tôi không thích học ở đó."]}, {"prompt": "How did Lan Tran feel when Swedish students called teachers by their first name?", "answer": "She felt it was rude", "alternatives": ["She thought it was rude", "She found it rude", "rude", "She felt that it was rude", "She thought that it was rude"], "reason": "Lan dùng từ rude để nhận xét cách gọi tên riêng của giáo viên.", "vi": "Lan cảm thấy điều đó là bất lịch sự.", "evidence": ["Lan Tran", "They sometimes called teachers by their first name. I thought it was rude!", "Đôi khi các bạn gọi giáo viên bằng tên riêng. Tôi nghĩ như thế là bất lịch sự!"]}, {"prompt": "Who did Paul Bennett stay with?", "answer": "His friend’s family", "alternatives": ["with his friend’s family", "He stayed with his friend’s family"], "reason": "Paul cho biết anh ở cùng gia đình của bạn mình.", "vi": "Paul Bennett ở cùng gia đình bạn anh ấy.", "evidence": ["Paul Bennett", "I went to a foreign country and stayed with my friend’s family.", "Tôi đến một nước khác và ở cùng gia đình bạn tôi."]}, {"prompt": "What did Paul Bennett do when he saw that they cooked the dog?", "answer": "He started crying and broke down", "alternatives": ["He started crying", "He started crying and broke down at the table", "He cried", "He cried and broke down at the table", "He began to cry"], "reason": "Paul mô tả phản ứng của mình bằng started crying và broke down.", "vi": "Anh ấy bắt đầu khóc và suy sụp ngay tại bàn ăn.", "evidence": ["Paul Bennett", "I started crying, and broke down at the table.", "Tôi bật khóc và suy sụp ngay tại bàn ăn."]}], "kind": "Đọc hiểu", "passage": true, "bilingual": [[["My family moved to Sweden because of my dad’s job.", "Gia đình tôi chuyển đến Thụy Điển vì công việc của bố."], ["I went to school there for a year.", "Tôi đi học ở đó một năm."], ["Well, I didn’t like it.", "Tôi không thích học ở đó."], ["The class was so noisy.", "Lớp học rất ồn."], ["Students would ask questions all the time.", "Học sinh liên tục đặt câu hỏi."], ["They spoke while the teacher was speaking and shouted at each other.", "Các bạn nói chuyện khi giáo viên đang nói và hét vào mặt nhau."], ["They even sat under their desks.", "Các bạn thậm chí còn ngồi dưới bàn học."], ["They sometimes called teachers by their first name.", "Đôi khi các bạn gọi giáo viên bằng tên riêng."], ["I thought it was rude!", "Tôi nghĩ như thế là bất lịch sự!"], ["It’s quite different from studying in my country.", "Điều đó khá khác so với việc học ở đất nước tôi."]], [["I went to a foreign country and stayed with my friend’s family.", "Tôi đến một nước khác và ở cùng gia đình bạn tôi."], ["When I arrived, they showed me a dog and asked: “Do you like this dog?”", "Khi tôi tới, họ chỉ cho tôi một con chó và hỏi: “Bạn có thích con chó này không?”"], ["I said: “Yeah, yeah.”", "Tôi nói: “Ừ, có chứ.”"], ["When it was time for dinner, I went to the kitchen and saw a plate of steaming meat.", "Đến giờ ăn tối, tôi vào bếp và thấy một đĩa thịt còn bốc khói."], ["I asked: “What is this?” and they all said: “Dog meat”.", "Tôi hỏi: “Đây là gì?” và mọi người đáp: “Thịt chó”."], ["Oh God!", "Ôi trời!"], ["They cooked the dog!", "Họ đã nấu con chó!"], ["I said I liked the dog, and they cooked it.", "Tôi nói tôi thích con chó, và họ đã nấu nó."], ["I started crying, and broke down at the table.", "Tôi bật khóc và suy sụp ngay tại bàn ăn."]]], "passageHTML": ["<strong>Different Lifestyles Around The World<\/strong>", "My family moved to Sweden because of my dad’s job. I went to school there for a year. Well, I didn’t like it. The class was so noisy. Students would ask questions all the time. They spoke while the teacher was speaking and shouted at each other. They even sat under their desks. They sometimes called teachers by their first name. I thought it was rude! It’s quite different from studying in my country.<br><i>Lan Tran, Viet Nam<\/i>", "I went to a foreign country and stayed with my friend’s family. When I arrived, they showed me a dog and asked: “Do you like this dog?” I said: “Yeah, yeah.” When it was time for dinner, I went to the kitchen and saw a plate of steaming meat. I asked: “What is this?” and they all said: “Dog meat”. Oh God! They cooked the dog! I said I liked the dog, and they cooked it. I started crying, and broke down at the table.<br><i>Paul Bennett, England<\/i>"]}, {"id": "ex14", "label": "Ex 3", "group": "D · Reading", "title": "Fill in each blank with a word to complete the passage.", "items": [{"prompt": "Blank (1)", "answer": "for", "alternatives": ["to"], "reason": "For different people nghĩa là đối với những người khác nhau.", "vi": "Sống lành mạnh có ý nghĩa khác nhau đối với mỗi người, nhưng ai cũng nên làm theo một số thói quen đơn giản để sống vui khỏe.", "evidence": ["Đoạn 1", "Healthy living has a different meaning (1) for different people, but some of these habits are pretty simple and should be followed by everyone in order to have a happy and healthy life.", "Sống lành mạnh có ý nghĩa khác nhau với mỗi người, nhưng một số thói quen khá đơn giản và ai cũng nên làm theo để sống vui khỏe."]}, {"prompt": "Blank (2)", "answer": "exercise", "alternatives": [], "reason": "Getting some exercise nghĩa là vận động. Bơi, chạy bộ và chơi bóng là các ví dụ.", "vi": "Nhiều người giữ dáng bằng cách vận động vài lần mỗi tuần, chẳng hạn bơi, chạy bộ hoặc chơi bóng.", "evidence": ["Đoạn 2", "Many people try to keep fit by getting some (2) exercise a few times a week, perhaps by going for a swim, by jogging in a park, or by playing active games like football or tennis.", "Nhiều người giữ dáng bằng cách vận động vài lần mỗi tuần, chẳng hạn bơi, chạy bộ trong công viên hoặc chơi bóng đá, quần vợt."]}, {"prompt": "Blank (3)", "answer": "eating", "alternatives": ["having", "following"], "reason": "Cần V-ing song song với having enough sleep. Eating a balanced diet nghĩa là ăn uống cân bằng.", "vi": "Hơn nữa, ăn uống cân bằng và ngủ đủ giấc cũng rất cần thiết.", "evidence": ["Đoạn 2", "Moreover, (3) eating a balanced diet and having enough sleep are essential too.", "Hơn nữa, ăn uống cân bằng và ngủ đủ giấc cũng rất cần thiết."]}, {"prompt": "Blank (4)", "answer": "take", "alternatives": [], "reason": "To chỉ mục đích và theo sau là động từ nguyên mẫu. Take a breath of fresh air là hít một hơi không khí trong lành.", "vi": "Hít thở không khí trong lành rất quan trọng. Đứng dậy vài phút để hít thở cũng có thể giúp tâm trạng tốt hơn.", "evidence": ["Đoạn 2", "Getting fresh air is also very important for your health, and taking few moments to get out of your chair to (4) take a breath of fresh air can improve your mood.", "Hít thở không khí trong lành rất quan trọng với sức khỏe. Đứng dậy vài phút để hít thở không khí trong lành cũng có thể giúp bạn thấy dễ chịu hơn."]}, {"prompt": "Blank (5)", "answer": "fresh", "alternatives": [], "reason": "Fresh air là cụm từ chỉ không khí trong lành, đã xuất hiện ở câu trước.", "vi": "Tóm lại, lối sống thư thái, chế độ ăn cân bằng, nhiều không khí trong lành và vận động đều quan trọng.", "evidence": ["Đoạn 3", "To sum up, a relaxed lifestyle, a balanced diet and plenty of (5) fresh air and exercise – these things are all important.", "Tóm lại, lối sống thư thái, chế độ ăn cân bằng, nhiều không khí trong lành và vận động đều quan trọng."]}], "kind": "Đọc hiểu", "passage": true, "bilingual": [[["We all want to have a healthy life and do a lot of things to stay healthy.", "Tất cả chúng ta đều muốn sống khỏe mạnh và làm nhiều việc để giữ gìn sức khỏe."], ["Healthy living has a different meaning (1) ___ different people, but some of these habits are pretty simple and should be followed by everyone in order to have a happy and healthy life.", "Sống lành mạnh có ý nghĩa khác nhau với mỗi người, nhưng một số thói quen khá đơn giản và ai cũng nên làm theo để sống vui khỏe."]], [["Many people try to keep fit by getting some (2) ___ a few times a week, perhaps by going for a swim, by jogging in a park, or by playing active games like football or tennis.", "Nhiều người giữ dáng bằng cách vận động vài lần mỗi tuần, chẳng hạn bơi, chạy bộ trong công viên hoặc chơi bóng đá, quần vợt."], ["Dancing classes are also popular.", "Các lớp khiêu vũ cũng phổ biến."], ["Moreover, (3) ___ a balanced diet and having enough sleep are essential too.", "Hơn nữa, ăn uống cân bằng và ngủ đủ giấc cũng rất cần thiết."], ["Getting fresh air is also very important for your health, and taking few moments to get out of your chair to (4) ___ a breath of fresh air can improve your mood.", "Hít thở không khí trong lành rất quan trọng với sức khỏe. Đứng dậy vài phút để hít thở không khí trong lành cũng có thể giúp bạn thấy dễ chịu hơn."]], [["To sum up, a relaxed lifestyle, a balanced diet and plenty of (5) ___ air and exercise – these things are all important.", "Tóm lại, lối sống thư thái, chế độ ăn cân bằng, nhiều không khí trong lành và vận động đều quan trọng."]]], "passageHTML": ["We all want to have a healthy life and do a lot of things to stay healthy. Healthy living has a different meaning (1) ___ different people, but some of these habits are pretty simple and should be followed by everyone in order to have a happy and healthy life.", "Many people try to keep fit by getting some (2) ___ a few times a week, perhaps by going for a swim, by jogging in a park, or by playing active games like football or tennis. Dancing classes are also popular. Moreover, (3) ___ a balanced diet and having enough sleep are essential too. Getting fresh air is also very important for your health, and taking few moments to get out of your chair to (4) ___ a breath of fresh air can improve your mood.", "To sum up, a relaxed lifestyle, a balanced diet and plenty of (5) ___ air and exercise – these things are all important."]}, {"id": "ex15", "label": "Ex 1", "group": "E · Writing", "title": "Mark the letter A, B, C, or D to show the underlined part that needs correction in each sentence.", "items": [{"prompt": "<u>At<\/u> weekends we <u>often<\/u> go swimming and <u>spending<\/u> time at the park <u>if<\/u> it is fine.", "choices": [["A", "At"], ["B", "often"], ["C", "spending"], ["D", "if"]], "answer": "C", "reason": "Go và spend phải song song, cùng làm động từ chính sau we.", "vi": "Cuối tuần, chúng tôi thường đi bơi và dành thời gian ở công viên nếu trời đẹp.", "markup": true, "correction": "spend"}, {"prompt": "I don’t know <u>what<\/u> she <u>manages<\/u> to maintain <u>her<\/u> expensive <u>lifestyle<\/u>.", "choices": [["A", "what"], ["B", "manages"], ["C", "her"], ["D", "lifestyle"]], "answer": "A", "reason": "Dùng how để hỏi cách cô ấy xoay xở duy trì lối sống đó.", "vi": "Tôi không biết cô ấy làm thế nào để duy trì lối sống đắt đỏ.", "markup": true, "correction": "how"}, {"prompt": "<u>Unless<\/u> you study <u>from home<\/u>, you need to pay attention <u>to<\/u> your electrical <u>equipment<\/u> and Internet access.", "choices": [["A", "Unless"], ["B", "from home"], ["C", "to"], ["D", "equipment"]], "answer": "A", "reason": "Việc học tại nhà là điều kiện dẫn tới nhu cầu chú ý đến thiết bị và mạng. Dùng if.", "vi": "Nếu học tại nhà, bạn cần chú ý đến thiết bị điện và kết nối Internet.", "markup": true, "correction": "If"}, {"prompt": "Knowing how <u>to relax<\/u> is vital for <u>ensure<\/u> your healthy lifestyle <u>and<\/u> restoring joy <u>in<\/u> your life.", "choices": [["A", "to relax"], ["B", "ensure"], ["C", "and"], ["D", "in"]], "answer": "B", "reason": "Sau giới từ for dùng V-ing. Ensuring song song với restoring.", "vi": "Biết cách thư giãn rất quan trọng để duy trì lối sống lành mạnh và tìm lại niềm vui trong cuộc sống.", "markup": true, "correction": "ensuring"}, {"prompt": "It is <u>unlawful<\/u> for people <u>to drive<\/u> <u>in the right<\/u> side of the road <u>in<\/u> India.", "choices": [["A", "unlawful"], ["B", "to drive"], ["C", "in the right"], ["D", "in"]], "answer": "C", "reason": "Dùng on the right side of the road để chỉ phía bên phải của đường.", "vi": "Ở Ấn Độ, lái xe bên phải đường là trái luật.", "markup": true, "correction": "on the right"}], "kind": "Trắc nghiệm"}, {"id": "ex16", "label": "Ex 2", "group": "E · Writing", "title": "Write meaningful sentences with the first conditional, using the words and phrases given.", "items": [{"prompt": "If / you / cook / dinner / I / do / dishes.", "answer": "If you cook dinner, I’ll do the dishes.", "alternatives": ["I will do the dishes if you cook dinner."], "reason": "Cook dùng hiện tại đơn trong mệnh đề if. I’ll do dùng tương lai đơn cho kết quả.", "vi": "Nếu bạn nấu bữa tối, tôi sẽ rửa bát.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "We / stay / a hotel / underground / if we travel / Coober Pedy, Australia.", "answer": "We will stay at a hotel underground if we travel to Coober Pedy, Australia.", "alternatives": ["We will stay in an underground hotel if we travel to Coober Pedy, Australia.", "If we travel to Coober Pedy, Australia, we will stay at an underground hotel.", "We will stay at an underground hotel if we travel to Coober Pedy, Australia.", "We will stay in a hotel underground if we travel to Coober Pedy, Australia."], "reason": "Dùng will stay trong mệnh đề chính và if we travel to trong mệnh đề điều kiện.", "vi": "Chúng tôi sẽ ở một khách sạn dưới lòng đất nếu đến Coober Pedy, Úc.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "He / not get / a good job / unless / improve / his IT skills.", "answer": "He won’t get a good job unless he improves his IT skills.", "alternatives": ["He can’t get a good job unless he improves his IT skills.", "He cannot get a good job unless he improves his IT skills.", "Unless he improves his IT skills, he won’t get a good job.", "He won’t get a good job if he doesn’t improve his IT skills."], "reason": "Unless dùng với hiện tại đơn. Chủ ngữ he đi với improves. Won’t hoặc can’t phù hợp ở vế chính.", "vi": "Anh ấy sẽ không kiếm được việc tốt nếu không cải thiện kỹ năng công nghệ thông tin.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "If you / visit / our town / we / take / to / famous / local restaurant.", "answer": "If you visit our town, we will take you to a famous local restaurant.", "alternatives": ["We will take you to a famous local restaurant if you visit our town."], "reason": "Sau if dùng visit ở hiện tại đơn. Vế chính dùng will take + người + to + nơi chốn.", "vi": "Nếu bạn đến thăm thị trấn của chúng tôi, chúng tôi sẽ đưa bạn tới một nhà hàng địa phương nổi tiếng.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}, {"prompt": "Unless / you / exercise / regularly / not / be able / lose / weight.", "answer": "Unless you exercise regularly, you won’t be able to lose weight.", "alternatives": ["You won’t be able to lose weight unless you exercise regularly.", "If you don’t exercise regularly, you won’t be able to lose weight."], "reason": "Dùng unless + hiện tại đơn. Be able to + động từ nghĩa là có thể làm gì.", "vi": "Trừ khi tập thể dục thường xuyên, bạn sẽ không thể giảm cân.", "hint": "Dùng hiện tại đơn trong mệnh đề if/unless, và will/won’t + động từ nguyên mẫu trong mệnh đề chỉ kết quả."}], "kind": "Điền từ và viết câu"}, {"id": "ex17", "label": "Ex 3", "group": "E · Writing", "title": "Write a paragraph (60–80 words) about the advantages OR disadvantages of street food.", "items": [{"prompt": "You can refer to the following: conveniences (convenient or not), prices (cheap or expensive), taste (delicious or not), health value (healthy or not).", "answer": null, "wordcount": true, "sample": "Street food has several advantages. First, it is convenient because you can buy it at markets or near schools without waiting long. Second, it is usually affordable, so students can enjoy a quick meal without spending much money. Finally, street food is often delicious and gives visitors a chance to try local dishes. I like buying street food from clean stalls that cook their food fresh.", "sourceSample": "In cities and towns, street food is becoming more and more well-liked, and for good reason. First of all, it is highly practical: you can get it whenever you want, from early in the morning until late at night, and you can find it everywhere. Second, because of its affordable prices, most people, particularly students, can afford it. Thirdly, it normally tastes good and is generally to everyone’s liking. In conclusion, there are several benefits to eating street food, which explains why so many people do so virtually daily."}], "kind": "Viết mở", "open": true}], "vocab": [["lifestyle", "n.", "/ˈlaɪfstaɪl/", "lối sống"], ["title", "n.", "/ˈtaɪtl/", "danh xưng"], ["greet", "v.", "/ɡriːt/", "chào hỏi"], ["surname", "n.", "/ˈsɜːneɪm/", "họ"], ["street food", "n. phr.", "/ˈstriːt fuːd/", "đồ ăn đường phố"], ["common practice", "n. phr.", "/ˈkɒmən ˈpræktɪs/", "thói quen phổ biến"], ["typically", "adv.", "/ˈtɪpɪkli/", "thường, thông thường"], ["light breakfast", "n. phr.", "/laɪt ˈbrekfəst/", "bữa sáng nhẹ"], ["in the habit of", "phr.", "/ɪn ðə ˈhæbɪt əv/", "có thói quen"], ["in a hurry", "phr.", "/ɪn ə ˈhʌri/", "đang vội"], ["leisurely", "adj./adv.", "/ˈleʒəli/", "thong thả"], ["fascinating", "adj.", "/ˈfæsɪneɪtɪŋ/", "hấp dẫn"], ["balanced diet", "n. phr.", "/ˌbælənst ˈdaɪət/", "chế độ ăn cân bằng"], ["handshaking", "n.", "/ˈhændʃeɪkɪŋ/", "việc bắt tay"], ["bow", "v.", "/baʊ/", "cúi chào"], ["hug", "v./n.", "/hʌɡ/", "ôm; cái ôm"], ["serve", "v.", "/sɜːv/", "phục vụ"], ["roadside", "n.", "/ˈrəʊdsaɪd/", "lề đường"], ["online learning", "n. phr.", "/ˌɒnlaɪn ˈlɜːnɪŋ/", "việc học trực tuyến"], ["dogsled", "n.", "/ˈdɒɡsled/", "xe trượt tuyết do chó kéo"], ["making crafts", "v. phr.", "/ˈmeɪkɪŋ krɑːfts/", "làm đồ thủ công"], ["native art", "n. phr.", "/ˈneɪtɪv ɑːt/", "nghệ thuật bản địa"], ["weaving", "n.", "/ˈwiːvɪŋ/", "việc dệt, đan"], ["weave", "v.", "/wiːv/", "dệt, đan"], ["tribal dance", "n. phr.", "/ˈtraɪbl dɑːns/", "điệu múa bộ tộc"], ["thread", "n.", "/θred/", "sợi chỉ"], ["gallery", "n.", "/ˈɡæləri/", "phòng trưng bày"], ["collection", "n.", "/kəˈlekʃn/", "bộ sưu tập"], ["be keen on", "phr.", "/biː kiːn ɒn/", "rất thích"], ["knit", "v.", "/nɪt/", "đan len"], ["native language", "n. phr.", "/ˈneɪtɪv ˈlæŋɡwɪdʒ/", "tiếng mẹ đẻ"], ["stick out one’s tongue", "v. phr.", "/stɪk aʊt wʌnz tʌŋ/", "thè lưỡi"], ["traditional", "adj.", "/trəˈdɪʃənl/", "truyền thống"], ["bridge", "n.", "/brɪdʒ/", "cây cầu"], ["broccoli", "n.", "/ˈbrɒkəli/", "bông cải xanh"], ["breakfast", "n.", "/ˈbrekfəst/", "bữa sáng"], ["algebra", "n.", "/ˈældʒɪbrə/", "đại số"], ["celebrate", "v.", "/ˈselɪbreɪt/", "ăn mừng"], ["present", "n.", "/ˈpreznt/", "món quà"], ["practise", "v.", "/ˈpræktɪs/", "luyện tập"], ["precious", "adj.", "/ˈpreʃəs/", "quý giá"], ["programme", "n.", "/ˈprəʊɡræm/", "chương trình"], ["express", "v.", "/ɪkˈspres/", "thể hiện"], ["brother", "n.", "/ˈbrʌðə(r)/", "anh hoặc em trai"], ["improve", "v.", "/ɪmˈpruːv/", "cải thiện"], ["bring", "v.", "/brɪŋ/", "mang đến"], ["briefly", "adv.", "/ˈbriːfli/", "một cách ngắn gọn"], ["prepare", "v.", "/prɪˈpeə(r)/", "chuẩn bị"], ["pray", "v.", "/preɪ/", "cầu nguyện"], ["temple", "n.", "/ˈtempl/", "đền"], ["attend", "v.", "/əˈtend/", "tham dự"], ["experiment", "n.", "/ɪkˈsperɪmənt/", "thí nghiệm"], ["first-term exam", "n. phr.", "/ˌfɜːst tɜːm ɪɡˈzæm/", "kỳ thi học kỳ một"], ["igloo", "n.", "/ˈɪɡluː/", "nhà tuyết"], ["revive", "v.", "/rɪˈvaɪv/", "khôi phục"], ["semester", "n.", "/sɪˈmestə(r)/", "học kỳ"], ["kilt", "n.", "/kɪlt/", "váy truyền thống Scotland"], ["furious", "adj.", "/ˈfjʊəriəs/", "giận dữ"], ["unless", "conj.", "/ənˈles/", "trừ khi, nếu không"], ["certainty", "n.", "/ˈsɜːtnti/", "sự chắc chắn"], ["certainly", "adv.", "/ˈsɜːtnli/", "chắc chắn"], ["cuisine", "n.", "/kwɪˈziːn/", "ẩm thực"], ["herb", "n.", "/hɜːb/", "rau thơm, thảo mộc"], ["seafood", "n.", "/ˈsiːfuːd/", "hải sản"], ["fish and chips", "n. phr.", "/fɪʃ ən tʃɪps/", "cá và khoai tây chiên"], ["kangaroo steak", "n. phr.", "/ˌkæŋɡəˈruː steɪk/", "bít tết kangaroo"], ["curry", "n.", "/ˈkʌri/", "cà ri"], ["vegetarian", "adj./n.", "/ˌvedʒəˈteəriən/", "thuộc về ăn chay; người ăn chay"], ["staple food", "n. phr.", "/ˈsteɪpl fuːd/", "lương thực chính"], ["occasion", "n.", "/əˈkeɪʒn/", "dịp"], ["population", "n.", "/ˌpɒpjuˈleɪʃn/", "dân số"], ["native peoples", "n. phr.", "/ˈneɪtɪv ˈpiːplz/", "các dân tộc bản địa"], ["maintain", "v.", "/meɪnˈteɪn/", "duy trì"], ["style", "n.", "/staɪl/", "phong cách"], ["carving", "n.", "/ˈkɑːvɪŋ/", "việc chạm khắc"], ["drumming", "n.", "/ˈdrʌmɪŋ/", "việc đánh trống"], ["experience", "v./n.", "/ɪkˈspɪəriəns/", "trải nghiệm; kinh nghiệm"], ["performance", "n.", "/pəˈfɔːməns/", "buổi hoặc tiết mục biểu diễn"], ["means of transport", "n. phr.", "/miːnz əv ˈtrænspɔːt/", "phương tiện đi lại"], ["mushing", "n.", "/ˈmʌʃɪŋ/", "môn điều khiển xe chó kéo"], ["musher", "n.", "/ˈmʌʃə(r)/", "người điều khiển xe chó kéo"], ["compete", "v.", "/kəmˈpiːt/", "thi đấu, cạnh tranh"], ["folk song", "n. phr.", "/fəʊk sɒŋ/", "bài dân ca"], ["penfriend", "n.", "/ˈpenfrend/", "bạn qua thư"], ["power goes off", "phr.", "/ˈpaʊə ɡəʊz ɒf/", "mất điện"], ["convenient", "adj.", "/kənˈviːniənt/", "tiện lợi"], ["comfortable", "adj.", "/ˈkʌmftəbl/", "thoải mái"], ["concentrate", "v.", "/ˈkɒnsntreɪt/", "tập trung"], ["interaction", "n.", "/ˌɪntərˈækʃn/", "sự tương tác"], ["sore eyes", "n. phr.", "/sɔːr aɪz/", "đau, mỏi mắt"], ["keep in touch", "v. phr.", "/kiːp ɪn tʌtʃ/", "giữ liên lạc"], ["impact", "n.", "/ˈɪmpækt/", "tác động"], ["independent", "adj.", "/ˌɪndɪˈpendənt/", "độc lập"], ["harmful", "adj.", "/ˈhɑːmfl/", "có hại"], ["equipment", "n.", "/ɪˈkwɪpmənt/", "thiết bị"], ["adopt", "v.", "/əˈdɒpt/", "áp dụng, tiếp nhận"], ["organiser", "n.", "/ˈɔːɡənaɪzə(r)/", "người tổ chức"], ["behave", "v.", "/bɪˈheɪv/", "cư xử"], ["invitation", "n.", "/ˌɪnvɪˈteɪʃn/", "lời mời"], ["mode", "n.", "/məʊd/", "hình thức, phương thức"], ["donate", "v.", "/dəʊˈneɪt/", "quyên góp"], ["charity", "n.", "/ˈtʃærəti/", "tổ chức từ thiện, việc từ thiện"], ["overweight", "adj.", "/ˌəʊvəˈweɪt/", "thừa cân"], ["diet", "n.", "/ˈdaɪət/", "chế độ ăn"], ["promise", "v./n.", "/ˈprɒmɪs/", "hứa; lời hứa"], ["mend", "v.", "/mend/", "sửa chữa"], ["broken", "adj.", "/ˈbrəʊkən/", "bị hỏng, bị vỡ"], ["print", "v.", "/prɪnt/", "in"], ["prevent", "v.", "/prɪˈvent/", "ngăn chặn"], ["brakes", "n. pl.", "/breɪks/", "phanh"], ["properly", "adv.", "/ˈprɒpəli/", "đúng cách, bình thường"], ["unique", "adj.", "/juˈniːk/", "độc đáo"], ["pronounce", "v.", "/prəˈnaʊns/", "phát âm"], ["pronunciation", "n.", "/prəˌnʌnsiˈeɪʃn/", "cách phát âm"], ["festival", "n.", "/ˈfestɪvl/", "lễ hội"], ["suitable", "adj.", "/ˈsuːtəbl/", "phù hợp"], ["behaviour", "n.", "/bɪˈheɪvjə(r)/", "hành vi"], ["practical", "adj.", "/ˈpræktɪkl/", "thiết thực"], ["original", "adj.", "/əˈrɪdʒənl/", "ban đầu, nguyên bản"], ["relationship", "n.", "/rɪˈleɪʃnʃɪp/", "mối quan hệ"], ["conditional", "adj./n.", "/kənˈdɪʃənl/", "có điều kiện; câu điều kiện"], ["respectful", "adj.", "/rɪˈspektfl/", "thể hiện sự tôn trọng"], ["cultural differences", "n. phr.", "/ˈkʌltʃərəl ˈdɪfrənsɪz/", "những khác biệt văn hóa"], ["harmless", "adj.", "/ˈhɑːmləs/", "vô hại"], ["lively", "adj.", "/ˈlaɪvli/", "sôi nổi"], ["greeting", "n.", "/ˈɡriːtɪŋ/", "lời chào"], ["nomadic", "adj.", "/nəʊˈmædɪk/", "du mục"], ["sociable", "adj.", "/ˈsəʊʃəbl/", "hòa đồng"], ["tribal", "adj.", "/ˈtraɪbl/", "thuộc bộ tộc"], ["abroad", "adv.", "/əˈbrɔːd/", "ở nước ngoài"], ["match", "v.", "/mætʃ/", "làm cho phù hợp; ghép"], ["lifestyle habits", "n. phr.", "/ˈlaɪfstaɪl ˈhæbɪts/", "thói quen sinh hoạt"], ["heart attack", "n. phr.", "/ˈhɑːt ətæk/", "cơn đau tim"], ["interactive", "adj.", "/ˌɪntərˈæktɪv/", "có tính tương tác"], ["platform", "n.", "/ˈplætfɔːm/", "nền tảng"], ["enable", "v.", "/ɪˈneɪbl/", "cho phép, tạo điều kiện"], ["distance", "n.", "/ˈdɪstəns/", "khoảng cách"], ["power cut", "n. phr.", "/ˈpaʊə kʌt/", "sự cắt điện, mất điện"], ["heritage", "n.", "/ˈherɪtɪdʒ/", "di sản"], ["exhibit", "n./v.", "/ɪɡˈzɪbɪt/", "hiện vật trưng bày; trưng bày"], ["assemble", "v.", "/əˈsembl/", "tập trung"], ["get on", "phr. v.", "/ɡet ɒn/", "lên xe, tàu"], ["fancy-dress party", "n. phr.", "/ˌfænsi ˈdres ˈpɑːti/", "tiệc hóa trang"], ["lend", "v.", "/lend/", "cho mượn"], ["perform", "v.", "/pəˈfɔːm/", "biểu diễn"], ["leisure", "n.", "/ˈleʒə(r)/", "thời gian rảnh"], ["obesity", "n.", "/əʊˈbiːsəti/", "bệnh béo phì"], ["refrigerator", "n.", "/rɪˈfrɪdʒəreɪtə(r)/", "tủ lạnh"], ["turn up", "phr. v.", "/tɜːn ʌp/", "xuất hiện, đến"], ["unexpected", "adj.", "/ˌʌnɪkˈspektɪd/", "bất ngờ"], ["unbelievable", "adj.", "/ˌʌnbɪˈliːvəbl/", "khó tin"], ["longhouse", "n.", "/ˈlɒŋhaʊs/", "nhà dài"], ["traffic jam", "n. phr.", "/ˈtræfɪk dʒæm/", "tắc đường"], ["mountainous", "adj.", "/ˈmaʊntənəs/", "thuộc vùng núi"], ["connection", "n.", "/kəˈnekʃn/", "kết nối"], ["outdoors", "adv.", "/ˌaʊtˈdɔːz/", "ngoài trời"], ["fit in", "phr. v.", "/fɪt ɪn/", "hòa nhập"], ["awkward", "adj.", "/ˈɔːkwəd/", "lúng túng, gượng gạo"], ["laugh off", "phr. v.", "/lɑːf ɒf/", "cười xòa cho qua"], ["sense of humour", "n. phr.", "/sens əv ˈhjuːmə(r)/", "khiếu hài hước"], ["judge", "v.", "/dʒʌdʒ/", "đánh giá"], ["flesh", "n.", "/fleʃ/", "da thịt"], ["forbidden", "adj.", "/fəˈbɪdn/", "bị cấm"], ["torn", "adj.", "/tɔːn/", "bị rách"], ["cautious", "adj.", "/ˈkɔːʃəs/", "thận trọng"], ["emotions", "n. pl.", "/ɪˈməʊʃnz/", "cảm xúc"], ["unwise", "adj.", "/ˌʌnˈwaɪz/", "thiếu khôn ngoan"], ["rude", "adj.", "/ruːd/", "bất lịch sự"], ["steaming", "adj.", "/ˈstiːmɪŋ/", "bốc hơi nóng"], ["break down", "phr. v.", "/breɪk daʊn/", "suy sụp, bật khóc"], ["keep fit", "v. phr.", "/kiːp fɪt/", "giữ vóc dáng, giữ sức khỏe"], ["essential", "adj.", "/ɪˈsenʃl/", "thiết yếu"], ["take a breath", "v. phr.", "/teɪk ə breθ/", "hít một hơi"], ["mood", "n.", "/muːd/", "tâm trạng"], ["vital", "adj.", "/ˈvaɪtl/", "rất quan trọng"], ["ensure", "v.", "/ɪnˈʃʊə(r)/", "đảm bảo"], ["restore", "v.", "/rɪˈstɔː(r)/", "khôi phục"], ["unlawful", "adj.", "/ʌnˈlɔːfl/", "trái luật"], ["underground", "adj./adv.", "/ˌʌndəˈɡraʊnd/", "dưới lòng đất"], ["regularly", "adv.", "/ˈreɡjələli/", "thường xuyên"], ["lose weight", "v. phr.", "/luːz weɪt/", "giảm cân"], ["affordable", "adj.", "/əˈfɔːdəbl/", "giá phải chăng"], ["health value", "n. phr.", "/helθ ˈvæljuː/", "giá trị đối với sức khỏe"]], "audio": {}, "assets": {}}</script>
+<script>
+'use strict';
+let data;
+const $ = id => document.getElementById(id);
+function element(tag, content, className) {
+  const node = document.createElement(tag);
+  if (content != null) node.textContent = content;
+  if (className) node.className = className;
+  return node;
+}
+function button(label, onClick, className) {
+  const node = element('button', label, className);
+  node.type = 'button';
+  node.addEventListener('click', onClick);
+  return node;
+}
+function link(label, id) {
+  const a = element('a', label);
+  a.href = '#' + id;
+  return a;
+}
+const expandContractions = value => value
+  .replace(/\bwon't\b/g,'will not').replace(/\bcan't\b/g,'cannot')
+  .replace(/n’t|n't/g,' not')
+  .replace(/\b(i|you|we|they|he|she|it)'ll\b/g,'$1 will');
+const normalize = value => expandContractions(value.normalize('NFKC').toLowerCase().replace(/[’‘]/g, "'")).replace(/[.,!?;:]/g, '').replace(/\s*\/\s*/g,' / ').replace(/\s+/g, ' ').trim();
+function say(word, dialect) {
+  if (!('speechSynthesis' in window)) return;
+  const voice = new SpeechSynthesisUtterance(word);
+  voice.lang = dialect;
+  const voices = speechSynthesis.getVoices();
+  const match = voices.find(v => v.lang.toLowerCase().replace('_','-') === dialect.toLowerCase());
+  if (match) voice.voice = match;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(voice);
+}
+function sound(word, dialect, label) {
+  const node = button(label, () => say(word,dialect));
+  node.setAttribute('aria-label', 'Nghe ' + word + ' (' + dialect + ')');
+  return node;
+}
+function loadVocabulary(){
+$('count').textContent = data.vocab.length;
+for (const [word,type,ipa,meaning] of data.vocab) {
+  const row = element('tr');
+  for (const value of [word,type,ipa,meaning]) row.append(element('td',value));
+  const controls = element('td');
+  controls.append(sound(word,'en-GB','UK'), document.createTextNode(' '), sound(word,'en-US','US'));
+  row.append(controls); $('vocab').append(row);
+}
+}
+const models = [];
+const blocks = new Map();
+let active = null;
+function initialize() {
+  data = JSON.parse($('unit-data').textContent);
+  loadVocabulary();
+  const menu = $('jump');
+  let group = '';
+  let groupRows;
+  for (const section of data.sections) {
+    const isTest = section.group === 'Kiểm tra';
+    const label = section.label || (isTest ? 'Câu ' + section.items[0].number + '–' + section.items.at(-1).number : 'Ex ' + section.id.slice(2));
+    const model = {section,label,index:0,step:1,studied:false,drafts:[],results:section.items.map(() => null)};
+    models.push(model);
+    if (section.group !== group) {
+      group = section.group;
+      const heading = element('h3',group);
+      heading.id = 'menu-' + section.id;
+      groupRows = element('div',null,'jump');
+      menu.append(heading,groupRows);
+      $('nav').insertBefore(button(group, () => {
+        $('exercise-kind').value = '';
+        $('exercise-kind').onchange();
+        showMenu(heading);
+      }), $('score'));
+    }
+    model.jump = button(label, () => openExercise(model));
+    model.jump.title = section.title;
+    groupRows.append(model.jump);
+  }
+  const kinds = $('exercise-kind');
+  const rows = [...menu.querySelectorAll('.jump')];
+  for (const kind of [...new Set(data.sections.map(section=>section.kind))]) {
+    const option = element('option',kind);
+    option.value = kind;
+    kinds.append(option);
+  }
+  kinds.onchange = () => {
+    for (const model of models) model.jump.hidden = Boolean(kinds.value && model.section.kind !== kinds.value);
+    for (const row of rows) {
+      row.hidden = [...row.children].every(control=>control.hidden);
+      row.previousElementSibling.hidden = row.hidden;
+    }
+  };
+  totals();
+}
+$('unlock').addEventListener('submit', event => {
+  event.preventDefault();
+  if ($('password').value.trim() !== '367') {
+    $('gate-error').textContent = 'Mật khẩu chưa đúng. Vui lòng thử lại.';
+    $('password').focus();
+    return;
+  }
+  $('password').value = '';
+  $('gate').hidden = true;
+  $('workspace').hidden = false;
+  initialize();
+  const match = models.find(m => '#' + m.section.id === location.hash);
+  if (match) openExercise(match);
+});
+for (const method of ['copy','cut','contextmenu','dragstart']) {
+  document.addEventListener(method,event => {
+    if (!$('workspace').hidden && $('workspace').contains(event.target)) event.preventDefault();
+  });
+}
+document.addEventListener('keydown',event => {
+  if (!$('workspace').hidden && (event.ctrlKey || event.metaKey) && ['c','x'].includes(event.key.toLowerCase())) event.preventDefault();
+});
+function showMenu(target = $('menu')) {
+  $('lessons').replaceChildren();
+  $('menu').hidden = false;
+  $('review').hidden = false;
+  active = null;
+  if (location.hash) history.replaceState(null,'',location.href.split('#')[0]);
+  target.scrollIntoView({block:'start'});
+}
+function openExercise(model) {
+  active = model;
+  $('menu').hidden = true;
+  $('review').hidden = true;
+  const article = element('article');
+  article.id = model.section.id;
+  $('lessons').replaceChildren(article);
+  history.replaceState(null,'','#'+article.id);
+  drawExercise(model,article);
+  article.scrollIntoView({block:'start'});
+}
+function unitImage(key) {
+  const image = element('img');
+  image.src = data.assets[key];
+  image.alt = 'Hình minh họa của bài';
+  image.className = 'unit-image';
+  return image;
+}
+function media(key) {
+  if (!blocks.has(key)) {
+    const [,encoded] = data.audio[key].split(',');
+    const bytes = Uint8Array.from(atob(encoded),character => character.charCodeAt(0));
+    blocks.set(key, URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'})));
+  }
+  const player = element('audio');
+  player.controls = true;
+  player.preload = 'metadata';
+  player.playbackRate = 1;
+  player.src = blocks.get(key);
+  player.addEventListener('play', () => {
+    document.querySelectorAll('audio').forEach(other => {
+      if (other !== player) other.pause();
+    });
+  });
+  return player;
+}
+function translation(section, open) {
+  const details = element('details',null,'translation');
+  details.open = open;
+  details.append(element('summary','Bản dịch song ngữ Anh–Việt'));
+  section.bilingual.forEach((paragraph,i) => {
+    if (section.bilingual.length > 1) details.append(element('h3',section.pronStudy ? (i === 0 ? '/br/' : '/pr/') : 'Đoạn ' + (i + 1)));
+    paragraph.forEach(([en,vi],j) => {
+      const line = element('div',null,'sentence');
+      const english = element('div');
+      if (section.pronStudy) {
+        const cluster = i === 0 ? 'br' : 'pr';
+        const position = en.indexOf(cluster);
+        english.append(en.slice(0,position), element('u',cluster), en.slice(position+2),
+          document.createTextNode(' '), sound(en,'en-GB','🔊'));
+      } else if (section.boldReplies && j === 1) english.append(element('mark',en));
+      else english.append(en);
+      line.append(english,element('div',vi,'vi'));
+      details.append(line);
+    });
+  });
+  return details;
+}
+function drawExercise(model, article) {
+  const section = model.section;
+  const listening = Boolean(section.script);
+  const heading = element('div',null,'head');
+  heading.append(element('span',model.label,'tag'),element('h3',section.title));
+  const actions = element('div',null,'action');
+  actions.append(button('Về chọn exercise', () => showMenu()),button('Reset exercise', () => {
+    model.results.fill(null);
+    model.drafts = [];
+    model.index = 0;
+    model.step = 1;
+    model.studied = false;
+    totals();
+    drawExercise(model,article);
+  }));
+  const exercise = element('div');
+  if (section.intro || section.introHTML) {
+    const intro = element('div', section.intro || null, 'unit-intro block');
+    if (section.introHTML) intro.innerHTML = section.introHTML;
+    exercise.append(intro);
+  }
+  if (section.image && !section.passage) exercise.append(unitImage(section.image));
+  if (section.study) {
+    if (section.audio) exercise.append(media(section.audio));
+    exercise.append(translation(section,true));
+    const done = button(model.studied ? '✓ Đã hoàn thành' : 'Đánh dấu đã học', () => {
+      model.studied = true;
+      totals();
+      done.textContent = '✓ Đã hoàn thành';
+      done.disabled = true;
+    });
+    done.disabled = model.studied;
+    exercise.append(done);
+    article.replaceChildren(heading,actions,exercise);
+    return;
+  }
+  const parts = [heading,actions];
+  if (listening) {
+    const tabs = element('div',null,'tabs');
+    const step1 = button('Step 1 · Nghe và đọc', () => changeStep(1));
+    const step2 = button('Step 2 · Làm bài', () => changeStep(2));
+    tabs.append(step1,step2);
+    parts.push(tabs);
+    function changeStep(step) {
+      model.step = step;
+      study.hidden = step !== 1;
+      exercise.hidden = step !== 2;
+      if (step === 1) player2.pause();
+      else player1.pause();
+      step1.setAttribute('aria-pressed',String(step === 1));
+      step2.setAttribute('aria-pressed',String(step === 2));
+    }
+    const study = element('div',null,'block transcript');
+    const player1 = media(section.audio);
+    const player2 = media(section.audio);
+    study.append(player1,translation(section,true));
+    exercise.append(player2);
+    parts.push(study);
+    changeStep(model.step);
+  } else if (section.audio) {
+    exercise.append(media(section.audio));
+  }
+  const questions = element('div');
+  if (section.passage) {
+    const grid = element('div',null,'dual');
+    const reading = element('div',null,'pane');
+    reading.tabIndex = 0;
+    reading.setAttribute('aria-label','Bài đọc');
+    reading.append(element('h3','Bài đọc'));
+    if (section.image) reading.append(unitImage(section.image));
+    for (const paragraph of section.passageHTML) {
+      const block = element('p');
+      block.innerHTML = paragraph;
+      reading.append(block);
+    }
+    reading.append(translation(section,false));
+    questions.className = 'pane';
+    questions.tabIndex = 0;
+    questions.setAttribute('aria-label','Câu hỏi');
+    grid.append(reading,questions);
+    exercise.append(grid);
+  } else exercise.append(questions);
+  parts.push(exercise);
+  article.replaceChildren(...parts);
+  if (section.passage || listening) drawBatch(model,questions);
+  else drawQuestion(model,questions);
+}
+function drawBatch(model, questions) {
+  const items = model.section.items;
+  const submitted = model.results.every(Boolean);
+  const cards = items.map((_,i) => makeQuestion(model,i,null,true));
+  const status = element('p',null,'feedback');
+  status.setAttribute('role','status');
+  const action = element('div',null,'action');
+  if (submitted) {
+    status.textContent = model.section.open ? 'Đã nộp phần tự luyện.' : 'Kết quả: ' + model.results.filter(r => r.correct).length + '/' + items.length + ' câu đúng.';
+    questions.replaceChildren(status,...cards);
+    questions.scrollTop = 0;
+    status.scrollIntoView({block:'nearest'});
+    return;
+  }
+  const submit = button('Nộp bài', () => {
+    if (model.results.every(Boolean)) return;
+    const firstBlank = items.findIndex((_,i) => !model.drafts[i]?.trim());
+    if (firstBlank !== -1) {
+      status.textContent = 'Hãy trả lời tất cả câu hỏi trước khi nộp.';
+      cards[firstBlank].scrollIntoView({block:'nearest'});
+      cards[firstBlank].querySelector('input, button')?.focus({preventScroll:true});
+      return;
+    }
+    model.results = items.map((q,i) => resultFor(q,model.drafts[i]));
+    totals();
+    drawBatch(model,questions);
+  },'primary');
+  action.append(submit,status);
+  questions.replaceChildren(...cards,action);
+}
+function resultFor(q,value) {
+  const correct = q.answer !== null &&
+    [q.answer,...(q.alternatives || [])].some(answer => normalize(answer)===normalize(value));
+  return {value,correct};
+}
+function drawQuestion(model, questions) {
+  const section = model.section;
+  const i = model.index;
+  const navigation = element('div',null,'nav-question');
+  const choose = element('select');
+  choose.setAttribute('aria-label','Chọn câu để làm');
+  section.items.forEach((item,j) => {
+    const option = element('option','Câu ' + (item.number ?? j+1) + (model.results[j] ? ' ✓' : ''));
+    option.value = j;
+    choose.append(option);
+  });
+  choose.value = i;
+  choose.onchange = () => move(Number(choose.value));
+  const previous = button('Previous', () => move(i-1));
+  const next = button('Next', () => move(i+1));
+  previous.disabled = i === 0;
+  next.disabled = i === section.items.length - 1;
+  navigation.append(previous,choose,next);
+  questions.replaceChildren(navigation,makeQuestion(model,i,() => {
+    drawQuestion(model,questions);
+    questions.querySelector('.feedback')?.scrollIntoView({block:'nearest'});
+  }));
+  questions.scrollTop=0;
+  function move(to) {
+    model.index=to;
+    drawQuestion(model,questions);
+  }
+}
+function makeQuestion(model, i, onChange, batch = false) {
+  const section = model.section;
+  const q = section.items[i];
+  const selected = model.results[i];
+  const number = q.number ?? i+1;
+  const card = element('div',null,'question');
+  card.setAttribute('aria-label','Câu ' + number);
+  const prompt = element('div',number + '. ', 'qtext');
+  if(q.markup) prompt.insertAdjacentHTML('beforeend',q.prompt || (section.id === 'test8' ? 'Blank (' + number + ')' : ''));
+  else prompt.append(q.prompt);
+  card.append(prompt);
+  if (q.imageKey) card.append(unitImage(q.imageKey));
+  if(q.image) {
+    const pic = element('img'); pic.src=q.image; pic.alt='Hình ' + number; card.append(pic);
+  }
+  if (section.bank) {
+    const bank = element('details',null,'block');
+    bank.open = true;
+    bank.append(element('summary','Từ và cụm từ cho sẵn'),element('p',section.bank));
+    card.append(bank);
+  }
+  if (q.choices) {
+    const options = element('div',null,'options');
+    const controls = [];
+    for (const [letter, text] of q.choices) {
+      const label = /^[A-E]$/.test(letter) ? letter + '. ' : '';
+      const control = button(label, () => {
+        if (batch) {
+          model.drafts[i] = letter;
+          for (const [key,node] of controls) node.setAttribute('aria-pressed',String(key === letter));
+        } else grade(letter);
+      });
+      controls.push([letter,control]);
+      if (batch) control.setAttribute('aria-pressed',String(letter === (selected?.value ?? model.drafts[i])));
+      control.insertAdjacentHTML('beforeend',text);
+      if (selected) {
+        control.disabled = true;
+        if (letter === q.answer) control.classList.add('correct');
+        else if (letter === selected.value) control.classList.add('wrong');
+      }
+      if (section.pronounce) {
+        const cell = element('span',null,'pron-row');
+        const word = text.replace(/<[^>]+>/g,'');
+        cell.append(control,sound(word,'en-GB','🔊'));
+        options.append(cell);
+      } else options.append(control);
+    }
+    card.append(options);
+  } else if (section.classify === 'sounds') {
+    const words = q.prompt.match(/[A-Za-z]+|[^A-Za-z]+/g);
+    const marked = new Map();
+    const recorded = selected?.value.split(' / ') || [];
+    const practice = element('div',null,'sound-markers');
+    card.append(element('p','Chạm một lần để gạch dưới /br/, chạm lần hai để gạch dưới hai nét /pr/, chạm lần ba để bỏ dấu.'),practice,sound(q.prompt,'en-GB','🔊'));
+    const check = button('Check', () => grade(['br','pr'].map(type => [...marked.values()].filter(entry=>entry.type===type).map(entry=>entry.word).join(' ')).join(' / ')),'primary');
+    words.forEach((word,index) => {
+      if (!/[A-Za-z]/.test(word)) { practice.append(word); return; }
+      const toggle = button(word, () => {
+        const current = marked.get(index)?.type;
+        if (current === 'pr') marked.delete(index);
+        else marked.set(index,{word,type:current === 'br' ? 'pr' : 'br'});
+        update(toggle,word,marked.get(index)?.type);
+        check.disabled = !['br','pr'].every(type=>[...marked.values()].some(entry=>entry.type===type));
+      });
+      if (selected) {
+        toggle.disabled = true;
+        update(toggle,word,recorded[0]?.toLowerCase().split(' ').includes(word.toLowerCase()) ? 'br' :
+          recorded[1]?.toLowerCase().split(' ').includes(word.toLowerCase()) ? 'pr' : null);
+      }
+      practice.append(toggle);
+    });
+    function update(toggle,word,type) {
+      toggle.classList.toggle('br',type === 'br');
+      toggle.classList.toggle('pr',type === 'pr');
+      toggle.setAttribute('aria-label', type ? word + ' /' + type + '/' : word);
+    }
+    if (!selected) {check.disabled = true; card.append(check);}
+  } else if (q.blanks) {
+    const form = element('form');
+    const fields = element('div',null,'unit-multi');
+    const values = selected?.value.split('/') || [];
+    for (let j = 0; j < q.blanks; j++) {
+      const label = element('label','Ô trống ' + (j+1));
+      const field = element('input');
+      field.required = true;
+      field.readOnly = Boolean(selected);
+      field.value = values[j]?.trim() || '';
+      field.autocomplete = 'off';
+      label.append(field);
+      fields.append(label);
+    }
+    form.append(fields);
+    if (!selected) form.append(element('button','Check','primary'));
+    form.addEventListener('submit',event => {
+      event.preventDefault();
+      grade([...fields.querySelectorAll('input')].map(field=>field.value.trim()).join(' / '));
+    });
+    card.append(form);
+  } else if (section.checks) {
+    const form = element('form',null,'unit-checks');
+    const choices = section.checks.map(text => {
+      const label = element('label');
+      const field = element('input');
+      field.type = 'checkbox';
+      field.value = text;
+      field.checked = Boolean(selected?.value.split(' / ').includes(text));
+      field.disabled = Boolean(selected);
+      label.append(field,text);
+      form.append(label);
+      return field;
+    });
+    if (!selected) form.append(element('button','Nộp câu trả lời','primary'));
+    form.addEventListener('submit',event => {
+      event.preventDefault();
+      const picked = choices.filter(field=>field.checked).map(field=>field.value);
+      if (picked.length) grade(picked.join(' / '));
+    });
+    card.append(form);
+  } else if (q.tokens) {
+    const answer = element('div',null,'answer-row');
+    const pool = element('div',null,'options');
+    card.append(answer,pool);
+    const used = model.drafts[i] ||= [];
+    function renderTokens() {
+      answer.replaceChildren(...used.map(index => button(q.tokens[index], () => {
+        used.splice(used.indexOf(index),1);
+        renderTokens();
+      })));
+      pool.replaceChildren(...q.tokens.map((token,index) => {
+        const node=button(token, () => {used.push(index);renderTokens();});
+        node.disabled=used.includes(index);
+        return node;
+      }));
+      check.disabled=used.length!==q.tokens.length;
+    }
+    const check=button('Check', () => grade(used.map(index => q.tokens[index]).join(' ')),'primary');
+    if (selected) answer.append(selected.value);
+    else {card.append(check);renderTokens();}
+  } else {
+    const form = element('form');
+    const field = element(section.open ? 'textarea' : 'input');
+    field.required = true;
+    field.lang = 'en';
+    field.autocomplete = 'off';
+    field.value = typeof model.drafts[i] === 'string' ? model.drafts[i] : '';
+    field.oninput = () => model.drafts[i] = field.value;
+    field.setAttribute('aria-label','Đáp án câu ' + number);
+    if(q.prefix && !selected) form.append(element('b',q.prefix + ' '));
+    form.append(field);
+    if(section.open) field.rows = q.wordcount ? 7 : 4;
+    if (q.wordcount) {
+      const words = element('small','0 từ');
+      const updateWordCount = () => words.textContent = (field.value.trim().match(/\S+/g) || []).length + ' từ';
+      field.addEventListener('input',updateWordCount);
+      if (selected) field.value = selected.value;
+      updateWordCount();
+      form.append(words);
+    }
+    if (selected) {
+      field.value = selected.value;
+      field.readOnly=true;
+    } else if (batch) {
+      field.value = model.drafts[i] ?? '';
+      field.addEventListener('input', () => model.drafts[i] = field.value);
+      form.addEventListener('submit', event => event.preventDefault());
+    } else {
+      const check=element('button', section.open ? 'Nộp câu trả lời' : 'Check','primary');
+      form.append(document.createTextNode(' '),check);
+      form.addEventListener('submit',event => {
+        event.preventDefault();
+        const value=field.value.trim();
+        if(!value) return;
+        const leading=q.prefix && !normalize(value).startsWith(normalize(q.prefix)+' ');
+        grade(leading ? q.prefix + ' ' + value : value);
+      });
+    }
+    card.append(form);
+  }
+  const helpers=element('div',null,'action');
+  if (q.hint && !selected) {
+    const hint=element('p',null,'note');
+    hint.hidden=true;
+    helpers.append(button('HINT',() => {
+      hint.textContent=q.hint;
+      hint.hidden=!hint.hidden;
+    }),hint);
+  }
+  if (!batch) {
+    helpers.append(button('Reset câu',() => {
+      model.results[i]=null;
+      delete model.drafts[i];
+      totals();
+      onChange();
+    }));
+    card.append(helpers);
+  }
+  if (selected) {
+    const feedback=element('div',null,'feedback');
+    feedback.setAttribute('role','status');
+    if (section.open) {
+      const sample=element('details',null,'block');
+      sample.append(element('summary','Xem bài mẫu'),element('div',q.sample,'block'));
+      if (q.sourceSample) {
+        const sourceSample = element('details',null,'block');
+        sourceSample.append(element('summary','Bài mẫu trong tài liệu'),element('p',q.sourceSample));
+        sample.append(sourceSample);
+      }
+      feedback.append(sample);
+    } else {
+      const option=q.choices?.find(([key])=>key===q.answer)?.[1];
+      let key=option ? option.replace(/<[^>]+>/g,'') : q.answer;
+      if(q.correction) key+=' → '+q.correction;
+      feedback.append(element('strong',(selected.correct?'✓ Đúng':'✗ Chưa đúng')+' · '+key,selected.correct?'':'bad'));
+      feedback.append(element('p',q.reason),element('p','Nghĩa tiếng Việt: '+q.vi,'vi'));
+      if(q.evidence) {
+        const [position,en,vi]=q.evidence;
+        const quote=element('div',null,'note');
+        quote.append(element('b',(section.script?'Trong lời thoại · ':'Trong bài đọc · ')+position),element('p',en),element('p',vi,'vi'));
+        feedback.append(quote);
+      }
+    }
+    card.append(feedback);
+  }
+  return card;
+  function grade(value) {
+    if(model.results[i]) return;
+    model.results[i]=resultFor(q,value);
+    totals();
+    onChange();
+  }
+}
+function totals() {
+  const max=models.reduce((sum,m)=>sum+(m.section.open?0:m.results.length),0);
+  const correct=models.reduce((sum,m)=>sum+m.results.filter(r=>r?.correct).length,0);
+  const answered=models.reduce((sum,m)=>sum+m.results.filter(Boolean).length,0);
+  $('score').textContent=correct+'/'+max+' điểm';
+  $('totals').textContent=correct+'/'+max+' điểm · '+correct+' câu đúng · Đã trả lời '+answered+' câu.';
+  for(const m of models) m.jump.classList.toggle('done',m.section.study ? m.studied : m.results.every(Boolean));
+}
+$('resetAll').onclick=() => {
+  if (!window.confirm('Xóa toàn bộ câu trả lời và điểm để làm lại?')) return;
+  for(const m of models) {m.results.fill(null);m.drafts=[];m.index=0;m.step=1;m.studied=false;}
+  totals();
+  if(active) openExercise(active);
+};
+$('email').onclick=() => {
+  const email=$('teacher');
+  if (!email.value.trim() || !email.checkValidity()) {
+    $('status').textContent='Nhập địa chỉ email của giáo viên để tạo thư.';
+    email.focus();
+    return;
+  }
+  const summary=models.map(m=>{
+    const answered=m.results.filter(Boolean).length;
+    const correct=m.results.filter(r=>r?.correct).length;
+    return m.section.group+' · '+m.label+' — '+(m.section.study ? (m.studied ? 'Đã học' : 'Chưa học') : m.section.open ? answered+'/'+m.results.length+' câu tự luyện' : correct+'/'+m.results.length+' đúng, đã nộp '+answered+'/'+m.results.length);
+  });
+  const body=['Họ tên: '+$('student').value,'Lớp: '+$('classroom').value,$('totals').textContent,...summary].join('\n');
+  location.href='mailto:'+encodeURIComponent(email.value.trim())+'?subject='+encodeURIComponent('Kết quả Unit 6 – Lifestyles · SBT')+'&body='+encodeURIComponent(body);
+};
+
+</script>
+</body>
+</html>
